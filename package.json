@@ -1,6 +1,6 @@
 {
   "name": "quick-tools.js",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "description": "An npm package that helps developers to use various predefine methods from this package.",
   "main": "dist/index.js",
