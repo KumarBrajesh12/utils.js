@@ -1,8 +1,11 @@
 {
-  "name": "utils.js",
+  "name": "toolbox.js",
   "version": "1.0.0",
   "description": "An npm package that helps developers to use various predefine methods from this package.",
   "main": "index.ts",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
