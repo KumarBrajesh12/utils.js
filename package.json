@@ -1,13 +1,15 @@
 {
-  "name": "toolbox.js",
+  "name": "quick-tools.js",
   "version": "1.0.0",
+  "type": "module",
   "description": "An npm package that helps developers to use various predefine methods from this package.",
   "main": "index.ts",
   "publishConfig": {
     "access": "public"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc", 
+    "prepublish": "npm run build"
   },
   "repository": {
     "type": "git",
