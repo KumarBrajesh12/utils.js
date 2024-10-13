@@ -1,6 +1,6 @@
 {
   "name": "quick-tools.js",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "An npm package that helps developers to use various predefine methods from this package.",
   "main": "index.ts",
@@ -8,7 +8,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc", 
+    "build": "tsc",
     "prepublish": "npm run build"
   },
   "repository": {
