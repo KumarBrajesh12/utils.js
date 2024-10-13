@@ -9,8 +9,14 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "composite": true,
-    "emitDeclarationOnly": false  // Compile JS and emit declarations
+    "emitDeclarationOnly": false
   },
-  "include": ["src/**/*", "index.ts"],  // Include index.ts explicitly
-  "exclude": ["node_modules", "**/*.spec.ts"]
+  "include": [
+    "src/**/*",
+    "index.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts"
+  ]
 }

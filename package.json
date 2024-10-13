@@ -9,7 +9,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "rm -rf dist && tsc",
+    "build": "rm -rf dist && tsc && npm run rename-mjs",
+    "rename-mjs": "find dist -name '*.js' -exec bash -c 'mv \"$0\" \"${0%.js}.mjs\"' {} \\;",
     "prepublish": "npm run build"
   },
   "repository": {
