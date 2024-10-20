@@ -2,8 +2,9 @@
 
 ## Overview
 
-`quick-tools.js` is a lightweight npm package designed to simplify the process of obtaining all the utility functions that are generally used in developement to make the developement fast not write too much code. this package contain a lot of functions that make proccess faster for the development and contain most of the function provided by libraries like lodash, date-fns, and more interesting fuctions like formatting related and also have copy to clipboard function, currency symbols from ISO currency codes. With this package, developers can easily retrieve the currency symbol associated with a specific ISO currency code, and also for the currency formate according to their iso making it convenient for currency formatting in applications.
-it will convert the formate to the local formate according to the provided ISO.
+`quick-tools.js` is a lightweight npm package designed to simplify the process of obtaining utility functions commonly used in development, helping to speed up the workflow by reducing the amount of code that needs to be written. This package contains numerous functions that accelerate development, including most functions provided by libraries like Lodash and date-fns, as well as additional useful functions such as formatting utilities, a "copy to clipboard" function, and currency symbols derived from ISO currency codes. With this package, developers can easily retrieve the currency symbol associated with a specific ISO currency code and format currency based on the provided ISO code, making it convenient for currency formatting in applications by converting it to the local format.
+
+
 
 ## Installation
 
@@ -12,6 +13,7 @@ You can install `quick-tools.js` via npm:
 ```
 npm install quick-tools.js
 ```
+
 OR
 
 ```
@@ -26,19 +28,22 @@ To use `quick-tools.js`, simply import the `getCurrencySymbol` function and pass
 
 ```javascript
 
-import { calculateAge, getCurrencyWithSymbol } from "quick-tools.js";
+import { getCurrencyWithSymbol } from "quick-tools.js";
 // or
 // import {getCurrencySymbol} from 'br-currency-iso-to-symbol';
 
 // Get currency symbol for USD
 const usdSymbol = getCurrencySymbol('USD');
-console.log(usdSymbol); // Output: "$"
+console.log(usdSymbol.symbol); // Output: "$"
 
 // Format amount with currency symbol and precision
 const formattedAmount = getCurrencySymbol('EUR', 1234.5678, 2);
 console.log(formattedAmount); // Output:{ symbol: '€', formattedValue: '1.234,57', precision: 2 }
+ <p id="clip">hello from clipboard</p>
+<button type="button" onClick={() => copyToClipboardById('clip')}>
+    Copy this
+</button>
 ```
-
 
 ## License
 
